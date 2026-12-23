@@ -44,7 +44,6 @@ MySQL · MongoDB · PostgreSQL · Redis · Git · GitLab CI/CD
 
 ## 🌱 Currently learning
 
-- **Advanced Solidity:** Deepening my understanding of smart contract development, Solidity patterns, and the design considerations involved in building blockchain applications.
 - **Hyperledger Besu:** Learning about permissioned Ethereum networks and the tooling used to operate enterprise blockchain infrastructure.
 - **Technical Communication:** Practicing how to explain technical decisions clearly, collaborate across teams, and communicate implementation details to different audiences.
 
